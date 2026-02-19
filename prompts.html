@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Prompts - PromptVault AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 min-h-screen text-slate-800 font-sans">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 glass-panel border-b border-white/40">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2">
+                <div class="bg-indigo-600 p-2 rounded-lg shadow-lg">
+                    <i class="ri-sparkling-fill text-white text-xl"></i>
+                </div>
+                <span class="text-2xl font-bold">PromptVault AI</span>
+            </a>
+            <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+                <a href="index.html" class="hover:text-indigo-600">Home</a>
+                <a href="prompts.html" class="text-indigo-600 font-bold">Prompts</a>
+                <a href="dashboard.html" class="hover:text-indigo-600">Dashboard</a>
+            </div>
+            <a href="dashboard.html" class="bg-indigo-600 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-indigo-700 shadow-lg">Get Started</a>
+        </div>
+    </nav>
+
+    <div class="pt-28 pb-10 px-6 max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row gap-8">
+            
+            <!-- Sidebar -->
+            <div class="w-full md:w-64 space-y-6">
+                <div class="glass-panel p-6 rounded-2xl bg-white">
+                    <div class="flex items-center gap-2 mb-4 font-bold">
+                        <i class="ri-filter-3-line"></i> Filters
+                    </div>
+                    <div class="space-y-3">
+                        <label class="flex items-center gap-2 cursor-pointer">
+                            <input type="checkbox" checked class="accent-indigo-600"> <span class="text-sm">Marketing</span>
+                        </label>
+                        <label class="flex items-center gap-2 cursor-pointer">
+                            <input type="checkbox" class="accent-indigo-600"> <span class="text-sm">Coding</span>
+                        </label>
+                        <label class="flex items-center gap-2 cursor-pointer">
+                            <input type="checkbox" class="accent-indigo-600"> <span class="text-sm">Business</span>
+                        </label>
+                        <label class="flex items-center gap-2 cursor-pointer">
+                            <input type="checkbox" class="accent-indigo-600"> <span class="text-sm">Art & Design</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid -->
+            <div class="flex-1">
+                <h1 class="text-3xl font-bold mb-6">Explore Prompts</h1>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    
+                    <!-- Card 1 -->
+                    <div class="glass-panel bg-white p-4 rounded-2xl hover:-translate-y-1 transition duration-300 group shadow-lg">
+                        <div class="h-40 bg-gradient-to-br from-blue-100 to-indigo-100 rounded-xl mb-4 relative flex items-center justify-center">
+                            <i class="ri-chat-smile-2-line text-4xl text-indigo-300"></i>
+                            <span class="absolute top-2 right-2 bg-white/90 px-2 py-1 rounded-md text-xs font-bold">ChatGPT</span>
+                        </div>
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-xs font-bold text-indigo-500 bg-indigo-50 px-2 py-1 rounded-full">Marketing</span>
+                            <span class="text-xs font-bold text-yellow-500"><i class="ri-star-fill"></i> 4.9</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-1">Ultimate Copywriting</h3>
+                        <p class="text-sm text-slate-500 mb-4 line-clamp-2">Generate high-converting sales copy in seconds.</p>
+                        <div class="flex items-center justify-between border-t border-slate-100 pt-4">
+                            <span class="text-xl font-bold text-slate-900">$29.99</span>
+                            <button class="text-indigo-600 font-semibold text-sm hover:underline">View Details</button>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="glass-panel bg-white p-4 rounded-2xl hover:-translate-y-1 transition duration-300 group shadow-lg">
+                        <div class="h-40 bg-gradient-to-br from-purple-100 to-pink-100 rounded-xl mb-4 relative flex items-center justify-center">
+                            <i class="ri-brush-line text-4xl text-purple-300"></i>
+                            <span class="absolute top-2 right-2 bg-white/90 px-2 py-1 rounded-md text-xs font-bold">Midjourney</span>
+                        </div>
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-xs font-bold text-indigo-500 bg-indigo-50 px-2 py-1 rounded-full">Creative</span>
+                            <span class="text-xs font-bold text-yellow-500"><i class="ri-star-fill"></i> 5.0</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-1">Realistic Portraits</h3>
+                        <p class="text-sm text-slate-500 mb-4 line-clamp-2">Create stunning 8k photorealistic human portraits.</p>
+                        <div class="flex items-center justify-between border-t border-slate-100 pt-4">
+                            <span class="text-xl font-bold text-slate-900">$19.99</span>
+                            <button class="text-indigo-600 font-semibold text-sm hover:underline">View Details</button>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="glass-panel bg-white p-4 rounded-2xl hover:-translate-y-1 transition duration-300 group shadow-lg">
+                        <div class="h-40 bg-gradient-to-br from-green-100 to-emerald-100 rounded-xl mb-4 relative flex items-center justify-center">
+                            <i class="ri-code-s-slash-line text-4xl text-green-300"></i>
+                            <span class="absolute top-2 right-2 bg-white/90 px-2 py-1 rounded-md text-xs font-bold">GPT-4</span>
+                        </div>
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-xs font-bold text-indigo-500 bg-indigo-50 px-2 py-1 rounded-full">Coding</span>
+                            <span class="text-xs font-bold text-yellow-500"><i class="ri-star-fill"></i> 4.7</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-1">React Component Gen</h3>
+                        <p class="text-sm text-slate-500 mb-4 line-clamp-2">Instant React + Tailwind code generator.</p>
+                        <div class="flex items-center justify-between border-t border-slate-100 pt-4">
+                            <span class="text-xl font-bold text-slate-900">$24.99</span>
+                            <button class="text-indigo-600 font-semibold text-sm hover:underline">View Details</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
